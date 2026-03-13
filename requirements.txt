@@ -1,0 +1,6 @@
+scrapy
+beautifulsoup4
+networkx
+neo4j
+matplotlib
+twisted
